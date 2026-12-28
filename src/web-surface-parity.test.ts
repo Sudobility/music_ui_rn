@@ -170,9 +170,8 @@ const DIFFERENT_SHAPE: Record<string, string> = {
   PianoKeyboardView:
     'KeyboardPanel + PianoKeyboard (takes `document` and a measured `height`)',
   PianoKeyboardViewProps: 'see PianoKeyboardView',
-  GenerateTrackDialog:
-    'GenerateTrackSheet (builds the request itself from `score`; the web caller builds it)',
-  GenerateTrackDialogProps: 'see GenerateTrackDialog',
+  MidiImportApi:
+    'native import dialog receives parsed bytes and decode callbacks from its host',
   ScoreEditorView:
     'ScrollingScore + EditorToolbar here; the composing half is still in the apps',
   ScoreEditorViewProps: 'see ScoreEditorView',
@@ -186,30 +185,9 @@ const NOT_YET: Record<string, string> = {
   AppLayoutProps: 'see AppLayout',
   Toasts: 'app-side: features/toasts/Toasts.tsx (one app-wide queue)',
   ToastsProps: 'see Toasts',
-  MidiImportWizard:
-    'app-side: features/documents/MidiImportSheet.tsx (no preview step)',
-  MidiImportWizardProps: 'see MidiImportWizard',
-  MidiImportApi: 'see MidiImportWizard',
-  TrackerFitDialog:
-    'app-side: inlined in ExportSheet; needs @sudobility/music_codecs as a peer here',
-  TrackerFitDialogProps: 'see TrackerFitDialog',
-  ShortcutHelpDialog:
-    'app-side: features/shortcuts/ShortcutsSheet.tsx (grouped, no docs link)',
-  ShortcutHelpDialogProps: 'see ShortcutHelpDialog',
-  CreateSnapshotDialog: 'app-side: features/snapshots/SnapshotSheets.tsx',
-  CreateSnapshotDialogProps: 'see CreateSnapshotDialog',
-  OpenSnapshotDialog: 'app-side: features/snapshots/SnapshotSheets.tsx',
-  OpenSnapshotDialogProps: 'see OpenSnapshotDialog',
   ManagePublishedDialog:
     'app-side: inlined in features/snapshots/SnapshotsPanel.tsx',
   ManagePublishedDialogProps: 'see ManagePublishedDialog',
-  // Missing from the native product.
-  MusicXmlImportDialog:
-    'missing: native imports in one step, warnings shown afterwards',
-  MusicXmlImportDialogProps: 'see MusicXmlImportDialog',
-  useEditorShortcuts:
-    'missing: no hardware-keyboard editing natively (menu key equivalents only)',
-  PlaybackToggle: 'see useEditorShortcuts',
 };
 
 const ACCOUNTED = { ...WEB_ONLY, ...DIFFERENT_SHAPE, ...NOT_YET };

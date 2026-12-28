@@ -21,19 +21,19 @@ import {
 import type { ReplacementRegion } from '@sudobility/music_types';
 import { renderWithApp, testDocument } from '../../test/render';
 import { withHostStrings } from '../../test/host-strings';
-import { GenerateTrackSheet } from './GenerateTrackSheet';
+import { GenerateTrackDialog } from './GenerateTrackDialog';
 import { GenerationOverlay, GenerationStatusStrip } from './GenerationOverlay';
 import { ProjectOriginPanel } from './ProjectOriginPanel';
 import { ReplaceMusicDialog, ReplaceMusicSheet } from './ReplaceMusicSheet';
 
-describe('GenerateTrackSheet', () => {
+describe('GenerateTrackDialog', () => {
   function setup(
-    props: Partial<Parameters<typeof GenerateTrackSheet>[0]> = {}
+    props: Partial<Parameters<typeof GenerateTrackDialog>[0]> = {}
   ) {
     const score = createEmptyScore({ title: 'Waltz', measures: 12 });
     const onSubmit = jest.fn();
     const view = renderWithApp(
-      <GenerateTrackSheet
+      <GenerateTrackDialog
         open
         score={score}
         onClose={jest.fn()}

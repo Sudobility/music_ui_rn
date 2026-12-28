@@ -60,6 +60,7 @@ import {
   styleFamilyLabelKey,
   styleLabelKey,
   styleGenerationSettings,
+  styleMeterOptions,
 } from '@sudobility/music_lib';
 import type {
   GenerateScoreComplexity,
@@ -181,7 +182,11 @@ export function ScoreSetupFields({
   );
   const meterOptions = Object.keys(
     GENERATE_SCORE_TIME_SIGNATURE_OPTIONS
-  ).filter(meter => !styleSetting || styleSetting.timeSignature === meter);
+  ).filter(
+    meter =>
+      !styleSetting ||
+      styleMeterOptions(draft.style, styleSetting.timeSignature).includes(meter)
+  );
   const presets = (presetKeys ?? [])
     .filter(key => i18n.exists(`generateScore.preset.${key}`))
     .map(key => ({

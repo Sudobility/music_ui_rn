@@ -6,3 +6,4 @@ export * from './LyricEntryBar';
 export * from './ScoreActionsSheet';
 export * from './EditorToolbar';
 export * from './IssuesSheet';
+export * from './useEditorShortcuts';

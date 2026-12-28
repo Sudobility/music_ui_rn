@@ -1,4 +1,4 @@
-export * from './GenerateTrackSheet';
+export * from './GenerateTrackDialog';
 export * from './GenerationChoices';
 export * from './GenerationOverlay';
 export * from './ProjectOriginPanel';

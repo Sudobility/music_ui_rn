@@ -44,7 +44,7 @@ import type { Score } from '@sudobility/music_types';
 import { useGenerationModel } from './useGenerationModel';
 import type { GenerationModelPrefsStore } from './useGenerationModel';
 
-export type GenerateTrackSheetProps = {
+export type GenerateTrackDialogProps = {
   open: boolean;
   score: Score;
   onClose: () => void;
@@ -66,14 +66,14 @@ export type GenerateTrackSheetProps = {
 
 function ignore(): void {}
 
-export function GenerateTrackSheet({
+export function GenerateTrackDialog({
   open,
   score,
   onClose,
   onSubmit,
   submitting = false,
   devicePrefs,
-}: GenerateTrackSheetProps) {
+}: GenerateTrackDialogProps) {
   const { t } = useTranslation();
   const [prompt, setPrompt] = useState('');
   const [value, setValue] = useState(DEFAULT_INSTRUMENT_VALUE);
@@ -181,3 +181,7 @@ export function GenerateTrackSheet({
     </FormModal>
   );
 }
+
+/** @deprecated Use GenerateTrackDialog. */
+export const GenerateTrackSheet = GenerateTrackDialog;
+export type GenerateTrackSheetProps = GenerateTrackDialogProps;

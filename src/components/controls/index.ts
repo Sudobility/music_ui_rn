@@ -7,6 +7,8 @@ export * from './PendingButton';
 export * from './PressableCard';
 export * from './SegmentedTabs';
 export * from './SelectableText';
+export * from './ShortcutHelpDialog';
 export * from './Spinner';
 export * from './ToolbarSelect';
+export * from './TrackerFitDialog';
 export * from './usePendingAction';

@@ -8,3 +8,4 @@ export * from './spatial';
 export * from './piano-keyboard';
 export * from './score';
 export * from './score-editor';
+export * from './snapshots/SnapshotDialogs';
